@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\fomin\\Downloads\\test\\ithub-24.3\\qa_kt\\kt2\\src\\OrderPricing\\OrderPricing.csproj": {}
+    "C:\\Users\\fomin\\Downloads\\dsadad\\IThub-24.3\\QA_KT\\KT2\\src\\OrderPricing\\OrderPricing.csproj": {}
   },
   "projects": {
-    "C:\\Users\\fomin\\Downloads\\test\\ithub-24.3\\qa_kt\\kt2\\src\\OrderPricing\\OrderPricing.csproj": {
+    "C:\\Users\\fomin\\Downloads\\dsadad\\IThub-24.3\\QA_KT\\KT2\\src\\OrderPricing\\OrderPricing.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\fomin\\Downloads\\test\\ithub-24.3\\qa_kt\\kt2\\src\\OrderPricing\\OrderPricing.csproj",
+        "projectUniqueName": "C:\\Users\\fomin\\Downloads\\dsadad\\IThub-24.3\\QA_KT\\KT2\\src\\OrderPricing\\OrderPricing.csproj",
         "projectName": "OrderPricing",
-        "projectPath": "C:\\Users\\fomin\\Downloads\\test\\ithub-24.3\\qa_kt\\kt2\\src\\OrderPricing\\OrderPricing.csproj",
+        "projectPath": "C:\\Users\\fomin\\Downloads\\dsadad\\IThub-24.3\\QA_KT\\KT2\\src\\OrderPricing\\OrderPricing.csproj",
         "packagesPath": "C:\\Users\\fomin\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\fomin\\Downloads\\test\\ithub-24.3\\qa_kt\\kt2\\src\\OrderPricing\\obj\\",
+        "outputPath": "C:\\Users\\fomin\\Downloads\\dsadad\\IThub-24.3\\QA_KT\\KT2\\src\\OrderPricing\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\fomin\\AppData\\Roaming\\NuGet\\NuGet.Config"

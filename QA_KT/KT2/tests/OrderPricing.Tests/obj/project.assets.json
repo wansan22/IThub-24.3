@@ -1631,11 +1631,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\fomin\\Downloads\\test\\ithub-24.3\\qa_kt\\kt2\\tests\\orderpricing.tests\\OrderPricing.Tests.csproj",
+      "projectUniqueName": "C:\\Users\\fomin\\Downloads\\dsadad\\IThub-24.3\\QA_KT\\KT2\\tests\\OrderPricing.Tests\\OrderPricing.Tests.csproj",
       "projectName": "OrderPricing.Tests",
-      "projectPath": "C:\\Users\\fomin\\Downloads\\test\\ithub-24.3\\qa_kt\\kt2\\tests\\orderpricing.tests\\OrderPricing.Tests.csproj",
+      "projectPath": "C:\\Users\\fomin\\Downloads\\dsadad\\IThub-24.3\\QA_KT\\KT2\\tests\\OrderPricing.Tests\\OrderPricing.Tests.csproj",
       "packagesPath": "C:\\Users\\fomin\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\fomin\\Downloads\\test\\ithub-24.3\\qa_kt\\kt2\\tests\\orderpricing.tests\\obj\\",
+      "outputPath": "C:\\Users\\fomin\\Downloads\\dsadad\\IThub-24.3\\QA_KT\\KT2\\tests\\OrderPricing.Tests\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\fomin\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -1651,8 +1651,8 @@
           "framework": "net8.0",
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\fomin\\Downloads\\test\\ithub-24.3\\qa_kt\\kt2\\src\\OrderPricing\\OrderPricing.csproj": {
-              "projectPath": "C:\\Users\\fomin\\Downloads\\test\\ithub-24.3\\qa_kt\\kt2\\src\\OrderPricing\\OrderPricing.csproj"
+            "C:\\Users\\fomin\\Downloads\\dsadad\\IThub-24.3\\QA_KT\\KT2\\src\\OrderPricing\\OrderPricing.csproj": {
+              "projectPath": "C:\\Users\\fomin\\Downloads\\dsadad\\IThub-24.3\\QA_KT\\KT2\\src\\OrderPricing\\OrderPricing.csproj"
             }
           }
         }

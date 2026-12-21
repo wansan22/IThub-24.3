@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "LHtsI3vfffw=",
+  "dgSpecHash": "KW6jQB8Kqqc=",
   "success": true,
-  "projectFilePath": "C:\\Users\\fomin\\Downloads\\test\\ithub-24.3\\qa_kt\\kt2\\tests\\orderpricing.tests\\OrderPricing.Tests.csproj",
+  "projectFilePath": "C:\\Users\\fomin\\Downloads\\dsadad\\IThub-24.3\\QA_KT\\KT2\\tests\\OrderPricing.Tests\\OrderPricing.Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\fomin\\.nuget\\packages\\microsoft.applicationinsights\\2.22.0\\microsoft.applicationinsights.2.22.0.nupkg.sha512",
     "C:\\Users\\fomin\\.nuget\\packages\\microsoft.codecoverage\\17.11.1\\microsoft.codecoverage.17.11.1.nupkg.sha512",
