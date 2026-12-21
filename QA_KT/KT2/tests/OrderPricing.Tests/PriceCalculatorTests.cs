@@ -130,9 +130,9 @@ public class PriceCalculatorTests
     [TestMethod]
     public void RoundingAwayFromZero_CalculatesCorrectly()
     {
-        decimal subtotal = 1234.56m;
-        decimal expected = 1411.10m;
-        decimal actual = PriceCalculator.CalculateTotal(subtotal, true, false);
+        decimal subtotal = 1111.149m;
+        decimal expected = 1411.15m;
+        decimal actual = PriceCalculator.CalculateTotal(subtotal, false, false);
         Assert.AreEqual(expected, actual);
     }
 

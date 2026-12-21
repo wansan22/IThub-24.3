@@ -17,5 +17,6 @@ public static class PriceCalculator
             subtotal * (1m - discount), 2, MidpointRounding.AwayFromZero);
         decimal delivery = subtotal >= 4000m ? 0m : (express ? 500m : 300m);
         return goodsTotal + delivery;
-    }
+
+}
 }
