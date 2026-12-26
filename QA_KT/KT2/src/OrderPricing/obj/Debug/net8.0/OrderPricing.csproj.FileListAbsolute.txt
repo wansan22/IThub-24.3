@@ -22,3 +22,15 @@ C:\Users\fomin\Downloads\dsadad\ithub-24.3\QA_KT\kt2\src\OrderPricing\obj\Debug\
 C:\Users\fomin\Downloads\dsadad\ithub-24.3\QA_KT\kt2\src\OrderPricing\obj\Debug\net8.0\refint\OrderPricing.dll
 C:\Users\fomin\Downloads\dsadad\ithub-24.3\QA_KT\kt2\src\OrderPricing\obj\Debug\net8.0\OrderPricing.pdb
 C:\Users\fomin\Downloads\dsadad\ithub-24.3\QA_KT\kt2\src\OrderPricing\obj\Debug\net8.0\ref\OrderPricing.dll
+C:\Users\user\Downloads\sdaad\IThub-24.3\QA_KT\KT2\src\OrderPricing\bin\Debug\net8.0\OrderPricing.deps.json
+C:\Users\user\Downloads\sdaad\IThub-24.3\QA_KT\KT2\src\OrderPricing\bin\Debug\net8.0\OrderPricing.dll
+C:\Users\user\Downloads\sdaad\IThub-24.3\QA_KT\KT2\src\OrderPricing\bin\Debug\net8.0\OrderPricing.pdb
+C:\Users\user\Downloads\sdaad\IThub-24.3\QA_KT\KT2\src\OrderPricing\obj\Debug\net8.0\OrderPricing.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Downloads\sdaad\IThub-24.3\QA_KT\KT2\src\OrderPricing\obj\Debug\net8.0\OrderPricing.AssemblyInfoInputs.cache
+C:\Users\user\Downloads\sdaad\IThub-24.3\QA_KT\KT2\src\OrderPricing\obj\Debug\net8.0\OrderPricing.AssemblyInfo.cs
+C:\Users\user\Downloads\sdaad\IThub-24.3\QA_KT\KT2\src\OrderPricing\obj\Debug\net8.0\OrderPricing.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\sdaad\IThub-24.3\QA_KT\KT2\src\OrderPricing\obj\Debug\net8.0\OrderPricing.sourcelink.json
+C:\Users\user\Downloads\sdaad\IThub-24.3\QA_KT\KT2\src\OrderPricing\obj\Debug\net8.0\OrderPricing.dll
+C:\Users\user\Downloads\sdaad\IThub-24.3\QA_KT\KT2\src\OrderPricing\obj\Debug\net8.0\refint\OrderPricing.dll
+C:\Users\user\Downloads\sdaad\IThub-24.3\QA_KT\KT2\src\OrderPricing\obj\Debug\net8.0\OrderPricing.pdb
+C:\Users\user\Downloads\sdaad\IThub-24.3\QA_KT\KT2\src\OrderPricing\obj\Debug\net8.0\ref\OrderPricing.dll

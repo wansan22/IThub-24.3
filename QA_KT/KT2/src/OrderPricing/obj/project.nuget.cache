@@ -1,12 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "tH0kruyAD3k=",
+  "dgSpecHash": "pvVgVqQWH5Y=",
   "success": true,
-  "projectFilePath": "C:\\Users\\fomin\\Downloads\\dsadad\\IThub-24.3\\QA_KT\\KT2\\src\\OrderPricing\\OrderPricing.csproj",
-  "expectedPackageFiles": [
-    "C:\\Users\\fomin\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.34\\microsoft.netcore.app.ref.8.0.34.nupkg.sha512",
-    "C:\\Users\\fomin\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.34\\microsoft.windowsdesktop.app.ref.8.0.34.nupkg.sha512",
-    "C:\\Users\\fomin\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.34\\microsoft.aspnetcore.app.ref.8.0.34.nupkg.sha512"
-  ],
+  "projectFilePath": "C:\\Users\\user\\Downloads\\sdaad\\IThub-24.3\\QA_KT\\KT2\\src\\OrderPricing\\OrderPricing.csproj",
+  "expectedPackageFiles": [],
   "logs": []
 }
